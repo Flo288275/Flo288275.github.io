@@ -17,10 +17,43 @@ a { color: inherit; }
 .site-header { position: sticky; top: 0; z-index: 10; background: #17242bf2; backdrop-filter: blur(12px); border-bottom: 1px solid #ffffff24; }
 .nav { max-width: 1140px; margin: auto; padding: 18px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { color: #dcb18a; font: 500 clamp(18px,2vw,25px) Georgia, serif; text-decoration: none; }
-.menu { display: flex; align-items: center; gap: 21px; flex-wrap: wrap; }
-.menu a { color: #eee8df; text-decoration: none; font-size: 13px; letter-spacing: .02em; }
-.menu a:hover, .menu a:focus-visible { color: #e8b88e; }
-.menu .icon { font-size: 23px; line-height: 1; }
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+    flex-wrap: wrap;
+}
+
+.menu a,
+.menu button {
+    color: #eee8df;
+    text-decoration: none;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: 400;
+    letter-spacing: .02em;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu button:hover,
+.menu button:focus-visible {
+    color: #e8b88e;
+}
+
+.menu .icon {
+    appearance: none;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.75;
+    cursor: pointer;
+}
+
 .hero { background: radial-gradient(ellipse at 85% 25%, #42564d 0%, transparent 48%), linear-gradient(130deg,#15262b,#243739 65%,#172b31); color: #fffaf2; overflow: hidden; }
 .hero-inner { display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 8%; padding-top: 96px; padding-bottom: 104px; }
 .eyebrow { color: var(--copper); text-transform: uppercase; letter-spacing: .2em; font-weight: 700; font-size: 11px; }
