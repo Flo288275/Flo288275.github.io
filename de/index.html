@@ -126,6 +126,27 @@
     aria-label="Back to top">
     ↑
 </button>
+
+<script>
+    const backToTop = document.getElementById("backToTop");
+
+    // Show the button after scrolling down
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            backToTop.classList.add("visible");
+        } else {
+            backToTop.classList.remove("visible");
+        }
+    }, { passive: true });
+
+    // Smoothly scroll to the top
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
   
 </body>
 </html>
